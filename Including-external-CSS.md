@@ -1,7 +1,7 @@
 A pageSnippet file may include references to CSS stylesheet files.
 
 ```xml
-<ps:stylesheet src="url" />
+<ps:stylesheet src="url"/>
 ```
 
 On [import](https://github.com/Suppenhuhn79/pagesnippets/wiki/1.-Import) this stylesheets will be added as `<link rel="stylesheet" href="url"/>` to the document `<head>`.
