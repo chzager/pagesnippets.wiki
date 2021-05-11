@@ -3,12 +3,12 @@ Non-ps elements and non-ps attributes within a snippet may contain placeholders.
 Placeholders are enclosed in double curly brackets (e.g. `{{my-value}}`).
 
 > ### Example:
-> #### snippet:
+> #### Snippet:
 > ```xml
 > <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 > <ps:pagesnippets xmlns:ps="https://github.com/Suppenhuhn79/pagesnippets">
 >   <ps:snippet name="customer">
->     <div data-cusnumber="{{customer.number}}">
+>     <div class="customer" data-cusnumber="{{customer.number}}">
 >       <div>{{customer.name.salutation}} {{customer.name.last-name}}</div>
 >     </div>
 >   </ps:snippet>
@@ -30,7 +30,7 @@ Placeholders are enclosed in double curly brackets (e.g. `{{my-value}}`).
 > ```
 > #### Results in:
 > ```html
-> <div data-cusnumber="12345">
+> <div class="customer" data-cusnumber="12345">
 >   <div>Mr. Miller</div>
 > </div>
 > ```
