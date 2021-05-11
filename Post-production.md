@@ -6,6 +6,8 @@ Post-production can be used in any non-ps element within a ps:snippet.
 <div ps:postproduction="postproductionFunc">...</div>
 ```
 
+The post-production is a method of the production `owner` object. No return value expected.
+
 ```Javascript
 function postproductionFunc (element, variables)
 {
