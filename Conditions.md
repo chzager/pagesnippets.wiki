@@ -2,10 +2,10 @@ Parts of a snippet can be produced by condition. Condition elements can be used 
 
 There are two kinds of condition statements:
 
-**a) Simple condition (if)**
+**a) Simple condition**
 ```HTML
 <ps:if test="'{{foo}}' === 'bar'">
-  <!-- elements -->
+  <!-- elements if condition holds true -->
 </ps:if>
 ```
 
@@ -13,27 +13,27 @@ There are two kinds of condition statements:
 ```HTML
 <ps:if test="'{{foo}}' === 'bar'">
   <ps:then>
-    <!-- elements if condition is true -->
+    <!-- elements if condition holds true -->
   </ps:then>
   <ps:else>
-    <!-- elements if condition is false -->
+    <!-- elements if condition fails -->
   </ps:else>
 </ps:if>
 ```
 
 ## `test`-expressions
-A `test`-expression will be evaluated as a string. Meaning, you can only access a variable's value, but not the variable object itself.
+A `test`-expression will be evaluated as a string. Meaning, you can only access any of variables properties, but not execute methods.
 
 > ### Example:
->
 > ```html
 > <!-- this will not work -->
 > <ps:if test="typeof {{myObject}} === 'object'">
 > ```
-> Provide a variable `"typeof_myObject" = typeof myObject` instead. This represents an evaluable string.
->
+> Provide a variable `typeof_myObject = typeof myObject` or test on `{{myObject.constructor.name}}` (which provides an evaluable string) instead.
+
+> ### Example:
 > ```html
-> <!-- this will not work [I believe it actually does] -->
+> <!-- this will work because myArray.lenght is a property -->
 > <ps:if test="{{myArray.length}} === 0">
 > ```
-> Use `<ps:for-empty list="myArray">` instead.
+> You can also use [`<ps:for-empty list="myArray">`](https://github.com/Suppenhuhn79/pagesnippets/wiki/Lists).
