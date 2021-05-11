@@ -4,7 +4,7 @@ Snippet-elements that are HTML tags may contain event handler attributes. These 
 <div ps:onclick="clickHandler">click me!</div>
 ```
 
-The event handler is a method of the production `owner`-object.
+The event handler is a method of the production [`owner`](https://github.com/Suppenhuhn79/pagesnippets/wiki/2.-Produce)-object.
 
 ## Difference between `on<event>` and `ps:on<event>`
 
