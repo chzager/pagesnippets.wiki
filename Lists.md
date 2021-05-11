@@ -13,7 +13,7 @@ Each array item will get additional properties:
 If the array items are simple types (string, number or boolean), the array items will be transformed to objects having the `_position` and `_length`-properties. The original value will become the `_value`-property.
 
 > ### Example:
-> #### snippet:
+> #### Snippet:
 > ```xml
 > <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 > <ps:pagesnippets xmlns:ps="https://github.com/Suppenhuhn79/pagesnippets">
