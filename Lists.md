@@ -42,11 +42,10 @@ If the array items are simple types (string, number or boolean), the array items
 > </div>
 > ```
 
----
 
 ## Function calls / postproduction
 
-If there is a `<ps:call-function>`-element among the child elements or any of them contains a `ps:postproduction="func"`-attribute, the *variables* provided to the function is the current array item.
+If there is a [`<ps:call-function>`](https://github.com/Suppenhuhn79/pagesnippets/wiki/Function-calls)-element among the child elements or any of them contains a [`ps:postproduction="func"`](https://github.com/Suppenhuhn79/pagesnippets/wiki/Post-production)-attribute, the *variables* provided to the function is the current array item.
 
 ## Empty arrays
 
