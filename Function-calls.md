@@ -1,7 +1,7 @@
 You can call a function anywhere within a snippet.
 
 ```html
-<ps:call-function name="myFunc" />
+<ps:call-function name="myFunc"/>
 ```
 
 The function to call is a method of the production [`owner`](https://github.com/Suppenhuhn79/pagesnippets/wiki/3.-Produce)-object.
