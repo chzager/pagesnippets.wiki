@@ -1,10 +1,10 @@
-A pageSnippet file may include references to JavaScript files.
+A [pageSnippet file](https://github.com/Suppenhuhn79/pagesnippets/wiki/1.-Define) may include references to JavaScript files.
 
 ```xml
 <ps:script src="url"/>
 ```
 
-On [import](https://github.com/Suppenhuhn79/pagesnippets/wiki/1.-Import) this JavaScript references will be added as `<script src="url"></script>`-elements to the document `<head>`.
+On [import](https://github.com/Suppenhuhn79/pagesnippets/wiki/2.-Import) this JavaScript references will be added as `<script src="url"></script>`-elements to the document `<head>`.
 
 Already existing scripts are recognised and not added again.
 
