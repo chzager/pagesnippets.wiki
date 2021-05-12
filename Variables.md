@@ -1,4 +1,4 @@
-Non-ps elements and non-ps attributes within a snippet may contain placeholders. These will be replaced by variable values on production.
+Text and non-ps attributes within a snippet may contain placeholders. These will be replaced by variables values on production.
 
 Placeholders are enclosed in double curly brackets (e.g. `{{my-value}}`).
 
