@@ -12,7 +12,8 @@ Each array item will get additional properties:
 
 If the array items are simple types (string, number or boolean), the array items will be transformed to objects having the `_position` and `_count`-properties. The original value will become the `_value`-property.
 
-> ### Example:
+> ### Example
+> This example demonstrates the usage of Lists, "switch"-[conditions](https://github.com/Suppenhuhn79/pagesnippets/wiki/Conditions) and [text](https://github.com/Suppenhuhn79/pagesnippets/wiki/Text).
 > #### Snippet:
 > ```xml
 > <?xml version="1.0" encoding="utf-8" standalone="yes"?>
@@ -20,7 +21,18 @@ If the array items are simple types (string, number or boolean), the array items
 >   <ps:snippet name="nameslist">
 >     <div>
 >       <ps:for-each list="names">
->         <div>{{_position}}. {{_value}}</div>
+>         <ps:text>{{_value}}</ps:text>
+>         <ps:choose>
+>           <ps:if test="{{_position}} &lt; {{_count}} -1">
+>             <ps:text>,&#32;</ps:text>
+>           </ps:if>
+>           <ps:if test="{{_position}} &lt; {{_count}}">
+>             <ps:text>&#32;and&#32;</ps:text>
+>           </ps:if>
+>           <ps:else>
+>             <ps:text>.</ps:text>
+>           </ps:else>
+>         </ps:choose>
 >       </ps:for-each>
 >     </div>
 >   </ps:snippet>
@@ -29,17 +41,13 @@ If the array items are simple types (string, number or boolean), the array items
 > #### Script:
 > ```javascript
 > var variables = {
->   "names": ["Alice", "Bob", "Charly"]
+>   "names": ["Alice", "Bob", "Charly", "Debby"]
 > };
 > document.body.appendChild(pageSnippets.nameslist.produce(this, variables));
 > ```
 > #### Results in:
 > ```html
-> <div>
->   <div>1. Alice</div>
->   <div>2. Bob</div>
->   <div>3. Charly</div>
-> </div>
+> <div>Alice, Bob, Charly and Debby.</div>
 > ```
 
 
