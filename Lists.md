@@ -8,9 +8,9 @@
 
 Each array item will get additional properties:
 * `_position <number>` the items position within the array, starting at 1
-* `_length <number>` the total count of the arrays items
+* `_count <number>` the total count of the arrays items
 
-If the array items are simple types (string, number or boolean), the array items will be transformed to objects having the `_position` and `_length`-properties. The original value will become the `_value`-property.
+If the array items are simple types (string, number or boolean), the array items will be transformed to objects having the `_position` and `_count`-properties. The original value will become the `_value`-property.
 
 > ### Example:
 > #### Snippet:
