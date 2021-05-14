@@ -8,14 +8,14 @@ There are two kinds of condition statements:
   <!-- elements if condition holds true -->
 </ps:if>
 ```
-The content s produced, if the test holds true.
+The content is produced, if the test holds true.
 
 **b) Complex choice (if-then-else/select)**
 ```xml
 <ps:choose mode="strict">
   <ps:if test="'{{foo}}' === 'bar'">
     <!-- elements -->
-  </if>
+  </ps:if>
   <ps:else>
     <!-- elements -->
   </ps:else>
