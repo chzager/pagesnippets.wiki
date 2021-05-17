@@ -1,4 +1,4 @@
-[Variables](https://github.com/Suppenhuhn79/pagesnippets/wiki/Variables) that are arrays can be iterated. For each item in the array the child elements will be produced.
+[Data items](https://github.com/Suppenhuhn79/pagesnippets/wiki/Placeholders) that are arrays can be iterated. For each item in the array the child elements will be produced.
 
 ```html
 <ps:for-each list="myArray">
@@ -40,10 +40,10 @@ If the array items are simple types (string, number or boolean), the array items
 > ```
 > #### Script:
 > ```javascript
-> var variables = {
+> var data = {
 >   "names": ["Alice", "Bob", "Charly", "Debby"]
 > };
-> document.body.appendChild(pageSnippets.nameslist.produce(this, variables));
+> document.body.appendChild(pageSnippets.nameslist.produce(this, data));
 > ```
 > #### Results in:
 > ```html
@@ -53,7 +53,7 @@ If the array items are simple types (string, number or boolean), the array items
 
 ## Function calls / postproduction
 
-If there is a [`<ps:call-function>`](https://github.com/Suppenhuhn79/pagesnippets/wiki/Function-calls)-element among the child elements or any of them contains a [`ps:postproduction="func"`](https://github.com/Suppenhuhn79/pagesnippets/wiki/Post-production)-attribute, the *variables* provided to the function is the current array item.
+If there is a [`<ps:call-function>`](https://github.com/Suppenhuhn79/pagesnippets/wiki/Function-calls)-element among the child elements or any of them contains a [`ps:postproduction="func"`](https://github.com/Suppenhuhn79/pagesnippets/wiki/Post-production)-attribute, the *data* provided to the function is the current array item.
 
 ## Empty arrays
 
