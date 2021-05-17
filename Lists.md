@@ -17,7 +17,7 @@ If the array items are simple types (string, number or boolean), the array items
 > #### Snippet:
 > ```xml
 > <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-> <ps:pagesnippets xmlns:ps="https://github.com/Suppenhuhn79/pagesnippets">
+> <ps:pagesnippets xmlns:ps="https://github.com/suppenhuhn79/pagesnippets">
 >   <ps:snippet name="nameslist">
 >     <div>
 >       <ps:for-each list="names">
@@ -53,7 +53,7 @@ If the array items are simple types (string, number or boolean), the array items
 
 ## Function calls / postproduction
 
-If there is a [`<ps:call-function>`](https://github.com/Suppenhuhn79/pagesnippets/wiki/Function-calls)-element among the child elements or any of them contains a [`ps:postproduction="func"`](https://github.com/Suppenhuhn79/pagesnippets/wiki/Post-production)-attribute, the *data* provided to the function is the current array item.
+If there is a [`<ps:call-function>`](https://github.com/Suppenhuhn79/pagesnippets/wiki/Function-calls)-element among the child elements or any of them contains a [`ps:postproduction="…"`](https://github.com/Suppenhuhn79/pagesnippets/wiki/Post-production)-attribute, the *data* provided to the function is the current array item.
 
 ## Empty arrays
 
