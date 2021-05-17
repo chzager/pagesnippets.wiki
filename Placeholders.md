@@ -1,4 +1,4 @@
-Text and non-ps attributes within a snippet may contain placeholders. These will be replaced by variables values on production.
+Text and non-ps attributes within a snippet may contain placeholders. These will be replaced by values on production.
 
 Placeholders are enclosed in double curly brackets (e.g. `{{my-value}}`).
 
@@ -16,7 +16,7 @@ Placeholders are enclosed in double curly brackets (e.g. `{{my-value}}`).
 > ```
 > #### Script:
 > ```javascript
-> var variables = {
+> var data = {
 >   "customer": {
 >     "number": 12345,
 >     "name": {
@@ -26,7 +26,7 @@ Placeholders are enclosed in double curly brackets (e.g. `{{my-value}}`).
 >     }
 >   }
 > };
-> document.body.appendChild(pageSnippets.customer.produce(this, variables));
+> document.body.appendChild(pageSnippets.customer.produce(this, data));
 > ```
 > #### Results in:
 > ```html
