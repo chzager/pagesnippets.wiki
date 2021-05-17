@@ -9,8 +9,8 @@ The function to call is a method of the production [`owner`](https://github.com/
 ```javascript
 myFunc = function(element, data)
 ```
-* `element <HTMLElement>` element that is currently produced
-* `data<object>` [placeholders](https://github.com/Suppenhuhn79/pagesnippets/wiki/Placeholders)-data that is used for this element production
+* `element <Element>` element that is currently produced
+* `data <object>` [placeholders](https://github.com/Suppenhuhn79/pagesnippets/wiki/Placeholders)-data that have been provided to produce the element
 
 No return value expected.
 
