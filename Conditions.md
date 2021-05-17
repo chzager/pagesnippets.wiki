@@ -1,4 +1,4 @@
-Parts of a snippet can be produced by condition. Condition elements can be used anywhere within a snippets.
+Parts of a snippet can be produced by condition. Condition elements can be used anywhere within a [snippet](https://github.com/Suppenhuhn79/pagesnippets/wiki/1.-Define#snippet-element).
 
 There are two kinds of condition statements:
 
@@ -29,13 +29,13 @@ There are two modes of processing the choice:
 * `mode="lax"` all matching `<ps:if>` will be produced.
 
 ## `test`-expressions
-A `test`-expression will be evaluated as a string. Meaning, you can only access any of variables properties, but not execute methods.
+A `test`-expression will be evaluated as a string. Meaning, you can only access any of [placeholders](https://github.com/Suppenhuhn79/pagesnippets/wiki/Placeholders) properties, but not execute methods.
 
 > ### Example:
 > ```html
 > <!-- this will not work -->
 > <ps:if test="typeof {{myObject}} === 'object'">
 > ```
-> Provide a variable `typeof_myObject = typeof myObject` (which provides an evaluable string) instead or test on `'{{myObject.constructor.name}}'`.
+> Provide a placeholder `typeof_myObject = typeof myObject` (which provides an evaluable string) instead or test on `'{{myObject.constructor.name}}'`.
 
 Keep in mind to enclose string values in quotes.
