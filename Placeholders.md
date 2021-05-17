@@ -6,7 +6,7 @@ Placeholders are enclosed in double curly brackets (e.g. `{{my-value}}`).
 > #### Snippet:
 > ```xml
 > <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-> <ps:pagesnippets xmlns:ps="https://github.com/Suppenhuhn79/pagesnippets">
+> <ps:pagesnippets xmlns:ps="https://github.com/suppenhuhn79/pagesnippets">
 >   <ps:snippet name="customer">
 >     <div class="customer" data-cusnumber="{{customer.number}}">
 >       <div>{{customer.name.salutation}} {{customer.name.last-name}}</div>
